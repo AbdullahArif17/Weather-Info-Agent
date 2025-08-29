@@ -1,0 +1,13 @@
+test file
+
+
+Q: What's the weather in Karachi?
+A: The current temperature in Karachi is 29.1°C, and it's partly cloudy.
+
+
+Q: How's the weather today in London?
+A: The current temperature in London is 17.2°C, and the weather is Overcast.
+
+
+Q: Can you tell me the current temperature in New York?
+A: The current temperature in New York is 23.9°C, and the sky is overcast.
